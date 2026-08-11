@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To_do App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="particles">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+    <div class="container">
+        
+
+        <h1>🚀 To_do App</h1>
+        <button id="darkModeBtn" onclick="darkMode()">🌙 Dark Mode</button>
+
+<div class="progress-box">
+    <p>Task Progress</p>
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+    <span id="progressText">0% Completed</span>
+</div>
+        <p class="subtitle">Manage your tasks with deadline & timer</p>
+
+
+        <div class="task-box">
+
+            <input type="text" id="taskInput" placeholder="Enter your task">
+
+
+            <select id="category">
+                <option value="Study">📚 Study</option>
+                <option value="Work">💼 Work</option>
+                <option value="Personal">🏠 Personal</option>
+                <option value="Other">⭐ Other</option>
+            </select>
+
+
+            <input type="datetime-local" id="deadline">
+
+
+            <button onclick="addTask()">Add Task</button>
+
+        </div>
+
+
+        <div class="filter">
+            <select id="filterTask" onchange="filterTasks()">
+                <option value="All">All Tasks</option>
+                <option value="Completed">Completed</option>
+                <option value="Pending">Pending</option>
+            </select>
+        </div>
+
+
+        <div id="taskList">
+
+           <div id="taskList" ondragover="allowDrop(event)" ondrop="dropTask(event)">
+</div>
+
+        </div>
+
+
+    </div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
